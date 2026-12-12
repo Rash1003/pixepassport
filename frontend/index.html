@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PixiePassport | Your Travel Diary</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">✦ PixiePassport</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#wishlist">My Wishlist</a>
+        </nav>
+
+        <a href="#wishlist" class="nav-button">My Travels ♡</a>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">✧ YOUR NEXT ADVENTURE STARTS HERE ✧</p>
+
+            <h1>
+                Collect places,<br>
+                <span>create memories.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover beautiful destinations, check the weather,
+                and keep all your dream travels in one little place.
+            </p>
+
+            <!-- Search Bar -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Where do you want to go?"
+                >
+
+                <button id="searchButton">
+                    Explore ✦
+                </button>
+            </div>
+
+            <p class="search-hint">
+                ✨ Paris, Tokyo, London... where will you go next?
+            </p>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="decoration-circle">
+                ✈
+            </div>
+            <span class="floating-star star-one">✦</span>
+            <span class="floating-star star-two">✧</span>
+            <span class="floating-star star-three">♡</span>
+        </div>
+
+    </section>
+
+
+    <!-- Search Results -->
+    <section class="explore-section" id="explore">
+
+        <div class="section-heading">
+            <p class="eyebrow">YOUR JOURNEY BEGINS</p>
+            <h2>Explore destinations</h2>
+            <p>Find your next favourite place.</p>
+        </div>
+
+        <div id="searchResults" class="results-container">
+            <p class="empty-message">
+                Your next adventure is just a search away. ✨
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section" id="wishlist">
+
+        <div class="section-heading">
+            <p class="eyebrow">YOUR LITTLE TRAVEL COLLECTION</p>
+            <h2>My Travel Wishlist ♡</h2>
+            <p>All the places you dream of visiting.</p>
+        </div>
+
+        <div id="wishlistContainer" class="wishlist-container">
+            <p class="empty-message">
+                Your wishlist is waiting for its first adventure!
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <h3>✦ PixiePassport</h3>
+        <p>Made for dreamers and wanderers. ♡</p>
+        <p class="copyright">© 2026 PixiePassport</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

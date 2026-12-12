@@ -2,6 +2,7 @@
 package com.pixiepassport.controller;
 
 import java.util.Map;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -12,6 +13,10 @@ import org.springframework.web.bind.annotation.RestController;
 import com.pixiepassport.service.DestinationService;
 import com.pixiepassport.service.GeocodingService;
 
+@CrossOrigin(origins = {
+    "http://127.0.0.1:5500",
+    "http://localhost:5500"
+})
 @RestController
 @RequestMapping("/api/destinations")
 public class DestinationController {
@@ -29,11 +34,15 @@ public class DestinationController {
 
     // Existing endpoint: Search city
     @GetMapping("/search")
-    public Map<String, Object> searchDestination(
-            @RequestParam String city) {
+public Map<String, Object> searchCity(@RequestParam String city) {
 
-        return geocodingService.searchCity(city);
+    if (city == null || city.trim().isEmpty()) {
+        throw new IllegalArgumentException(
+                "City name cannot be empty");
     }
+
+    return geocodingService.searchCity(city.trim());
+}
 
     // New endpoint: Get complete destination information
     @GetMapping("/{city}")
