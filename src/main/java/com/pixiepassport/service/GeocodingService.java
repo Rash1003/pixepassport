@@ -13,7 +13,7 @@ public class GeocodingService {
     private final RestClient restClient;
 
     public GeocodingService(RestClient.Builder builder) {
-        this.restClient = builder
+        this.restClient = builder.clone()
                 .baseUrl("https://geocoding-api.open-meteo.com")
                 .build();
     }
